@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <rect width="1200" height="720" rx="28" fill="#0F141B"/>
+  <rect x="36" y="36" width="1128" height="648" rx="20" fill="#151B24" stroke="#273140" stroke-width="2"/>
+  <circle cx="76" cy="76" r="8" fill="#22D3EE"/>
+  <text x="98" y="82" fill="#F3F4F6" font-family="system-ui, sans-serif" font-size="20" font-weight="600">Epilepsy Detection System — EEG Signal Classification (SVM)</text>
+  <rect x="955" y="58" width="175" height="36" rx="18" fill="#1C2532" stroke="#22D3EE" stroke-opacity="0.4"/>
+  <text x="1042" y="81" text-anchor="middle" fill="#22D3EE" font-family="monospace" font-size="14">Python • SVM</text>
+
+  <!-- EEG Signal Waveform Card -->
+  <rect x="64" y="132" width="1072" height="260" rx="18" fill="#0F141B" stroke="#273140"/>
+  <text x="94" y="170" fill="#9CA3AF" font-family="monospace" font-size="13">EEG SIGNAL PREPROCESSING &amp; ARTIFACT REMOVAL</text>
+  <line x1="94" y1="265" x2="1104" y2="265" stroke="#273140" stroke-dasharray="4 6"/>
+  <!-- Normal vs Seizure waveform -->
+  <path d="M94 265 Q120 245, 146 265 T198 265 T250 265 T302 265 T354 265 T406 265 T458 265 T510 265" stroke="#9CA3AF" stroke-width="2.5"/>
+  <path d="M510 265 L535 190 L555 340 L580 175 L605 350 L630 185 L655 335 L680 195 L705 330 L730 205 L755 320 L780 265" stroke="#22D3EE" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M780 265 Q810 248, 840 265 T900 265 T960 265 T1020 265 T1080 265" stroke="#9CA3AF" stroke-width="2.5"/>
+  <text x="240" y="345" fill="#9CA3AF" font-family="monospace" font-size="13">Normal Baseline Pattern</text>
+  <text x="645" y="368" text-anchor="middle" fill="#22D3EE" font-family="monospace" font-size="13">Detected Seizure Spike Window</text>
+
+  <!-- 3 Stage Cards -->
+  <rect x="64" y="420" width="340" height="228" rx="18" fill="#0F141B" stroke="#273140"/>
+  <text x="90" y="462" fill="#22D3EE" font-family="monospace" font-size="13">STEP 01</text>
+  <text x="90" y="500" fill="#F3F4F6" font-family="system-ui, sans-serif" font-size="22" font-weight="600">Signal Cleaning</text>
+  <text x="90" y="538" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="15">Normalization &amp; noise</text>
+  <text x="90" y="564" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="15">artifact removal on raw EEG</text>
+
+  <rect x="430" y="420" width="340" height="228" rx="18" fill="#0F141B" stroke="#273140"/>
+  <text x="456" y="462" fill="#22D3EE" font-family="monospace" font-size="13">STEP 02</text>
+  <text x="456" y="500" fill="#F3F4F6" font-family="system-ui, sans-serif" font-size="22" font-weight="600">Feature Extraction</text>
+  <text x="456" y="538" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="15">Statistical &amp; spectral</text>
+  <text x="456" y="564" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="15">features for pattern separation</text>
+
+  <rect x="796" y="420" width="340" height="228" rx="18" fill="#0F141B" stroke="#22D3EE" stroke-opacity="0.5"/>
+  <text x="822" y="462" fill="#22D3EE" font-family="monospace" font-size="13">STEP 03</text>
+  <text x="822" y="500" fill="#F3F4F6" font-family="system-ui, sans-serif" font-size="22" font-weight="600">Tuned SVM Classifier</text>
+  <text x="822" y="538" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="15">Cross-validated classification</text>
+  <text x="822" y="564" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="15">with user-friendly UI</text>
+</svg>

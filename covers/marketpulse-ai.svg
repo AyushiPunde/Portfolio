@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <rect width="1200" height="720" rx="28" fill="#0F141B"/>
+  <rect x="36" y="36" width="1128" height="648" rx="20" fill="#151B24" stroke="#273140" stroke-width="2"/>
+  <!-- Header -->
+  <circle cx="76" cy="76" r="8" fill="#22D3EE"/>
+  <text x="98" y="82" fill="#F3F4F6" font-family="system-ui, sans-serif" font-size="20" font-weight="600">MarketPulse-AI — Agentic RAG &amp; Local FinBERT Pipeline</text>
+  <rect x="945" y="58" width="185" height="36" rx="18" fill="#1C2532" stroke="#22D3EE" stroke-opacity="0.4"/>
+  <text x="1037" y="81" text-anchor="middle" fill="#22D3EE" font-family="monospace" font-size="14">FastAPI • Ollama</text>
+
+  <!-- Pipeline Architecture Boxes -->
+  <rect x="64" y="136" width="230" height="170" rx="16" fill="#0F141B" stroke="#273140"/>
+  <text x="86" y="172" fill="#22D3EE" font-family="monospace" font-size="13">01 / INGESTION</text>
+  <text x="86" y="206" fill="#F3F4F6" font-family="system-ui, sans-serif" font-size="20" font-weight="600">Concurrent Scrapers</text>
+  <text x="86" y="238" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="14">BeautifulSoup + APScheduler</text>
+  <text x="86" y="264" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="14">500+ financial news articles</text>
+
+  <path d="M294 221 L344 221" stroke="#22D3EE" stroke-width="2.5" stroke-dasharray="4 4"/>
+
+  <rect x="344" y="136" width="250" height="170" rx="16" fill="#0F141B" stroke="#22D3EE" stroke-opacity="0.6"/>
+  <text x="366" y="172" fill="#22D3EE" font-family="monospace" font-size="13">02 / SENTIMENT</text>
+  <text x="366" y="206" fill="#F3F4F6" font-family="system-ui, sans-serif" font-size="20" font-weight="600">FinBERT Scoring</text>
+  <text x="366" y="238" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="14">Real-time Bullish / Bearish</text>
+  <text x="366" y="264" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="14">Watchlist-aware classification</text>
+
+  <path d="M594 221 L644 221" stroke="#22D3EE" stroke-width="2.5" stroke-dasharray="4 4"/>
+
+  <rect x="644" y="136" width="250" height="170" rx="16" fill="#0F141B" stroke="#273140"/>
+  <text x="666" y="172" fill="#22D3EE" font-family="monospace" font-size="13">03 / AGENTIC RAG</text>
+  <text x="666" y="206" fill="#F3F4F6" font-family="system-ui, sans-serif" font-size="20" font-weight="600">ChromaDB + Llama 3.2</text>
+  <text x="666" y="238" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="14">Self-healing context refresh</text>
+  <text x="666" y="264" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="14">Offline privacy-first Ollama</text>
+
+  <path d="M894 221 L944 221" stroke="#22D3EE" stroke-width="2.5" stroke-dasharray="4 4"/>
+
+  <rect x="944" y="136" width="192" height="170" rx="16" fill="#0F141B" stroke="#273140"/>
+  <text x="964" y="172" fill="#22D3EE" font-family="monospace" font-size="13">04 / ALERTS</text>
+  <text x="964" y="206" fill="#F3F4F6" font-family="system-ui, sans-serif" font-size="20" font-weight="600">Email Triggers</text>
+  <text x="964" y="238" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="14">Sentiment-aware</text>
+  <text x="964" y="264" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="14">stock alerts</text>
+
+  <!-- Bottom Sentiment Pulse Visualization -->
+  <rect x="64" y="340" width="1072" height="308" rx="18" fill="#0F141B" stroke="#273140"/>
+  <text x="94" y="382" fill="#F3F4F6" font-family="system-ui, sans-serif" font-size="18" font-weight="600">Live Market Sentiment Signal &amp; Context Freshness Monitor</text>
+  <line x1="94" y1="435" x2="1104" y2="435" stroke="#273140" stroke-dasharray="4 6"/>
+  <line x1="94" y1="505" x2="1104" y2="505" stroke="#273140" stroke-dasharray="4 6"/>
+  <line x1="94" y1="575" x2="1104" y2="575" stroke="#273140"/>
+  <path d="M110 540 L185 510 L260 525 L335 465 L410 480 L485 430 L560 455 L635 405 L710 420 L785 390 L860 415 L935 375 L1010 395 L1085 360" stroke="#22D3EE" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="1085" cy="360" r="8" fill="#22D3EE"/>
+  <rect x="920" y="325" width="175" height="34" rx="8" fill="#151B24" stroke="#22D3EE" stroke-opacity="0.5"/>
+  <text x="1007" y="347" text-anchor="middle" fill="#22D3EE" font-family="monospace" font-size="13">Bullish: +0.84</text>
+</svg>

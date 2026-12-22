@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <rect width="1200" height="720" rx="28" fill="#0F141B"/>
+  <rect x="36" y="36" width="1128" height="648" rx="20" fill="#151B24" stroke="#273140" stroke-width="2"/>
+  <!-- Header -->
+  <circle cx="76" cy="76" r="8" fill="#22D3EE"/>
+  <text x="98" y="82" fill="#F3F4F6" font-family="system-ui, sans-serif" font-size="20" font-weight="600">GST State Health Monitor — Power BI &amp; MySQL Star Schema</text>
+  <rect x="940" y="58" width="190" height="36" rx="18" fill="#1C2532" stroke="#22D3EE" stroke-opacity="0.4"/>
+  <text x="1035" y="81" text-anchor="middle" fill="#22D3EE" font-family="monospace" font-size="14">Jul 2017 – Sep 2026</text>
+
+  <!-- 4 KPI Cards -->
+  <rect x="64" y="122" width="250" height="116" rx="16" fill="#0F141B" stroke="#273140"/>
+  <text x="86" y="156" fill="#9CA3AF" font-family="monospace" font-size="13">RECONCILIATION TOLERANCE</text>
+  <text x="86" y="206" fill="#22D3EE" font-family="system-ui, sans-serif" font-size="38" font-weight="700">±0.07 Cr</text>
+
+  <rect x="334" y="122" width="250" height="116" rx="16" fill="#0F141B" stroke="#273140"/>
+  <text x="356" y="156" fill="#9CA3AF" font-family="monospace" font-size="13">ON-TIME FILING RATE</text>
+  <text x="356" y="206" fill="#F3F4F6" font-family="system-ui, sans-serif" font-size="38" font-weight="700">52% → 82%</text>
+
+  <rect x="604" y="122" width="250" height="116" rx="16" fill="#0F141B" stroke="#273140"/>
+  <text x="626" y="156" fill="#9CA3AF" font-family="monospace" font-size="13">TOP 5 STATES SHARE</text>
+  <text x="626" y="206" fill="#F3F4F6" font-family="system-ui, sans-serif" font-size="38" font-weight="700">55.8%</text>
+
+  <rect x="874" y="122" width="262" height="116" rx="16" fill="#0F141B" stroke="#273140"/>
+  <text x="896" y="156" fill="#9CA3AF" font-family="monospace" font-size="13">STAR SCHEMA MODEL</text>
+  <text x="896" y="206" fill="#22D3EE" font-family="system-ui, sans-serif" font-size="38" font-weight="700">13 Tables</text>
+
+  <!-- Left Chart: Growth Trend -->
+  <rect x="64" y="264" width="660" height="384" rx="18" fill="#0F141B" stroke="#273140"/>
+  <text x="92" y="304" fill="#F3F4F6" font-family="system-ui, sans-serif" font-size="18" font-weight="600">GST Growth Deceleration vs On-Time Filing</text>
+  <line x1="92" y1="360" x2="692" y2="360" stroke="#273140" stroke-dasharray="4 6"/>
+  <line x1="92" y1="440" x2="692" y2="440" stroke="#273140" stroke-dasharray="4 6"/>
+  <line x1="92" y1="520" x2="692" y2="520" stroke="#273140" stroke-dasharray="4 6"/>
+  <line x1="92" y1="590" x2="692" y2="590" stroke="#273140"/>
+  <!-- Filing Up Curve -->
+  <path d="M110 545 C220 510, 320 455, 430 415 C530 380, 610 355, 675 340" stroke="#22D3EE" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="675" cy="340" r="7" fill="#22D3EE"/>
+  <text x="580" y="328" fill="#22D3EE" font-family="monospace" font-size="13">Filing: 82%</text>
+  <!-- Growth Slowing Curve -->
+  <path d="M110 365 C220 385, 340 445, 460 500 C560 540, 620 558, 675 568" stroke="#9CA3AF" stroke-width="3" stroke-dasharray="6 4"/>
+  <circle cx="675" cy="568" r="6" fill="#9CA3AF"/>
+  <text x="560" y="555" fill="#9CA3AF" font-family="monospace" font-size="13">Growth: 6.4%</text>
+
+  <!-- Right Panel: Refunds vs Collections & Issues -->
+  <rect x="748" y="264" width="388" height="384" rx="18" fill="#0F141B" stroke="#273140"/>
+  <text x="776" y="304" fill="#F3F4F6" font-family="system-ui, sans-serif" font-size="18" font-weight="600">Collections vs Refunds Growth</text>
+
+  <text x="776" y="362" fill="#9CA3AF" font-family="monospace" font-size="13">Refunds Growth</text>
+  <rect x="776" y="376" width="320" height="22" rx="11" fill="#1C2532"/>
+  <rect x="776" y="376" width="265" height="22" rx="11" fill="#22D3EE"/>
+  <text x="1068" y="392" fill="#F3F4F6" font-family="monospace" font-size="14" font-weight="700">23.5%</text>
+
+  <text x="776" y="438" fill="#9CA3AF" font-family="monospace" font-size="13">Gross Collections Growth</text>
+  <rect x="776" y="452" width="320" height="22" rx="11" fill="#1C2532"/>
+  <rect x="776" y="452" width="96" height="22" rx="11" fill="#64748B"/>
+  <text x="890" y="468" fill="#F3F4F6" font-family="monospace" font-size="14" font-weight="700">6.3%</text>
+
+  <rect x="776" y="512" width="332" height="110" rx="12" fill="#151B24" stroke="#273140"/>
+  <text x="796" y="544" fill="#22D3EE" font-family="monospace" font-size="13">DATA QUALITY AUDIT</text>
+  <text x="796" y="572" fill="#F3F4F6" font-family="system-ui, sans-serif" font-size="16">18 issues logged across 8 datasets</text>
+  <text x="796" y="598" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="14">Blank cess • Code mapping • Partial years</text>
+</svg>

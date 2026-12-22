@@ -14,9 +14,9 @@ import {
 
 import resumePdf from './resume_Ayushi.pdf'
 
-const gstMonitorImg = '/covers/gst-monitor.svg'
-const marketpulseImg = '/covers/marketpulse-ai.svg'
-const epilepsyImg = '/covers/epilepsy-eeg.svg'
+const gstMonitorImg = `${process.env.PUBLIC_URL}/covers/gst-monitor.svg`
+const marketpulseImg = `${process.env.PUBLIC_URL}/covers/marketpulse-ai.svg`
+const epilepsyImg = `${process.env.PUBLIC_URL}/covers/epilepsy-eeg.svg`
 
 export const name = 'Ayushi Punde'
 export const email = 'ayushipunde57@gmail.com'

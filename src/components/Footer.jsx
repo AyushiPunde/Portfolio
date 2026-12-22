@@ -7,7 +7,7 @@ import { gsap, scrollTo, whenIdle } from '../motion'
 
 const Footer = () => {
   const { pathname } = useLocation()
-  const onResume = pathname === '/resume'
+  const onResume = pathname.toLowerCase().includes('/resume')
   const root = useRef(null)
   const [copied, setCopied] = useState(false)
 

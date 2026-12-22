@@ -1,5 +1,5 @@
 import React, { useEffect, useRef } from 'react'
-import { FiArrowUpRight, FiDownload, FiMail, FiPhone, FiEye } from 'react-icons/fi'
+import { FiArrowLeft, FiArrowUpRight, FiDownload, FiMail, FiPhone, FiEye } from 'react-icons/fi'
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
 import { GoLink } from '../components/Transition'
@@ -33,6 +33,9 @@ const Resume = () => {
       <Navbar />
       <main id='main'>
         <header className='wrap pt-32 sm:pt-48 pb-14'>
+          <GoLink to='/' label='Home' className='r-fade inline-flex items-center gap-2 label hover:text-fg transition-colors mb-8'>
+            <FiArrowLeft /> Back to home
+          </GoLink>
           <h1 className='r-title font-display text-[clamp(3.2rem,10vw,9rem)] font-semibold tracking-[-0.045em] leading-[0.9]'>
             <span className='word-mask mr-[0.2em]'><span>Ayushi</span></span>
             <span className='word-mask'><span>Punde<span className='text-accent'>.</span></span></span>

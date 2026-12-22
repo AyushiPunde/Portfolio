@@ -1,10 +1,13 @@
 import React, { useEffect, useRef, useState } from 'react'
+import { useLocation } from 'react-router-dom'
 import { FiArrowUpRight, FiCopy, FiCheck, FiMail, FiLinkedin } from 'react-icons/fi'
 import { GoLink } from './Transition'
 import { email, linkedin, resume } from '../data'
 import { gsap, scrollTo, whenIdle } from '../motion'
 
 const Footer = () => {
+  const { pathname } = useLocation()
+  const onResume = pathname === '/resume'
   const root = useRef(null)
   const [copied, setCopied] = useState(false)
 
@@ -42,9 +45,11 @@ const Footer = () => {
             <a href={linkedin} target='_blank' rel='noreferrer' className='pill justify-start'>
               <FiLinkedin /> LinkedIn <FiArrowUpRight className='ml-auto' />
             </a>
-            <GoLink to={resume} label='Resume' className='pill justify-start'>
-              Read my resume <FiArrowUpRight className='ml-auto' />
-            </GoLink>
+            {!onResume && (
+              <GoLink to={resume} label='Resume' className='pill justify-start'>
+                Read my resume <FiArrowUpRight className='ml-auto' />
+              </GoLink>
+            )}
             <p className='h-5 text-sm text-accent' aria-live='polite'>{copied && 'Email copied'}</p>
           </div>
         </div>

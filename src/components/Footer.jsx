@@ -1,20 +1,12 @@
 import React, { useEffect, useRef, useState } from 'react'
 import { FiArrowUpRight, FiCopy, FiCheck, FiMail, FiLinkedin } from 'react-icons/fi'
 import { GoLink } from './Transition'
-import { email, github, linkedin, resume } from '../data'
+import { email, linkedin, resume } from '../data'
 import { gsap, scrollTo, whenIdle } from '../motion'
-
-const time = () => new Date().toLocaleTimeString('en-IN', { timeZone: 'Asia/Kolkata', hour: '2-digit', minute: '2-digit' })
 
 const Footer = () => {
   const root = useRef(null)
-  const [now, setNow] = useState(time)
   const [copied, setCopied] = useState(false)
-
-  useEffect(() => {
-    const t = setInterval(() => setNow(time()), 30000)
-    return () => clearInterval(t)
-  }, [])
 
   useEffect(() => whenIdle(root, () => {
     gsap.from('.cta-line > span', { yPercent: 110, duration: 1.2, ease: 'expo.out', stagger: 0.1, scrollTrigger: { trigger: root.current, start: 'top 75%' } })
@@ -57,20 +49,9 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className='mt-20 pt-8 border-t border-line grid grid-cols-2 md:grid-cols-4 gap-8 text-sm'>
-          <div><p className='label mb-2'>Portfolio</p><p>Ayushi Punde, {new Date().getFullYear()}</p></div>
-          <div><p className='label mb-2'>Local time</p><p>{now} IST, Pune</p></div>
-          <div>
-            <p className='label mb-2'>Links</p>
-            <div className='flex flex-wrap gap-x-5 gap-y-1'>
-              <a href={linkedin} target='_blank' rel='noreferrer' className='py-1 hover:text-accent'>LinkedIn</a>
-              <a href={github} target='_blank' rel='noreferrer' className='py-1 hover:text-accent'>GitHub</a>
-            </div>
-          </div>
-          <div className='md:text-right'>
-            <p className='label mb-2'>Navigation</p>
-            <button onClick={() => scrollTo(0)} className='py-1 hover:text-accent'>Back to top</button>
-          </div>
+        <div className='mt-20 pt-8 border-t border-line flex items-center justify-between gap-4 text-sm'>
+          <p>Ayushi Punde, {new Date().getFullYear()}</p>
+          <button onClick={() => scrollTo(0)} className='py-1 hover:text-accent'>Back to top</button>
         </div>
       </div>
     </footer>
